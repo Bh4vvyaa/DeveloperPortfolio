@@ -6,5 +6,4 @@ DeveloperPortfolio_Backups/
 *.tar.gz
 
 # Personal evidence and drafts stay local until reviewed before publication.
-Screenshots/*.png
 Portfolio/resume_draft.md

@@ -15,3 +15,5 @@ The Python summary script reads the saved response without making another networ
 ```bash
 python3 API/summarize_posts.py
 ```
+
+The mapped jq extraction is also saved in `github_profile_summary.json`, and the JSONPlaceholder array length is saved in `posts_count.txt` for review.

@@ -1,5 +1,7 @@
 # Q4 - Portfolio materials
 
-This folder will hold the one-page resume PDF and personalized learning roadmap. The root `index.html` is a starter for GitHub Pages. Replace TODOs with accurate information before publishing. Do not add a roll number, home address, private contact details, or other information you do not want public.
+This folder contains the one-page resume PDF and semester roadmap. The root `index.html` is the GitHub Pages website source and includes the student's name, university, program, introduction, skills, project card, and GitHub link.
 
-The resume is not final until the student supplies or enters real education, skills, project details, and public profile URLs. The suggested specialization is Cybersecurity because the student has worked on a cybersecurity capstone; change it if that is not their choice.
+The resume and page still need a LinkedIn URL if the student has an eligible profile. GitHub Pages has not yet been enabled or verified. Do not add a roll number, home address, private contact details, or information you do not want public.
+
+The roadmap proposes a Cybersecurity track and ISC2 Certified in Cybersecurity (CC) as a planned certification, subject to age eligibility and exam requirements. No certification is claimed as completed.
