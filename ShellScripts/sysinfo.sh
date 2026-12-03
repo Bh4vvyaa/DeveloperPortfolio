@@ -8,7 +8,7 @@ if [ "$(uname -s)" != "Linux" ]; then
   exit 1
 fi
 
-STUDENT_NAME=${STUDENT_NAME:-'[Set STUDENT_NAME locally]'}
+STUDENT_NAME=${STUDENT_NAME:-'Bhavya Johar'}
 STUDENT_ROLL=${STUDENT_ROLL:-'[Set STUDENT_ROLL locally]'}
 
 printf '%s\n' '========================================'
