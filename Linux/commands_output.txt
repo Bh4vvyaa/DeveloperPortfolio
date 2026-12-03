@@ -1,0 +1,1 @@
+PENDING: Run ./Linux/capture_commands.sh in a Linux terminal to replace this note with genuine command output.
