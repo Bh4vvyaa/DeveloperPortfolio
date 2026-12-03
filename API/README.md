@@ -9,3 +9,9 @@ Run it in Linux after installing `curl` and `jq` if needed:
 ```
 
 Review the saved JSON and explain the REST API and `jq` filter in your own words in `api_summary.md`.
+
+The Python summary script reads the saved response without making another network request:
+
+```bash
+python3 API/summarize_posts.py
+```
