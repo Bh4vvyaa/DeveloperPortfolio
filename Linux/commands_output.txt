@@ -1,1 +1,116 @@
-PENDING: Run ./Linux/capture_commands.sh in a Linux terminal to replace this note with genuine command output.
+DeveloperPortfolio - Linux evidence
+Captured: 2026-12-03T11:32:53+00:00
+
+--- System profile commands ---
+$ cat /etc/os-release
+PRETTY_NAME="Ubuntu 26.04.1 LTS"
+NAME="Ubuntu"
+VERSION_ID="26.04"
+VERSION="26.04.1 LTS (Resolute Raccoon)"
+VERSION_CODENAME=resolute
+ID=ubuntu
+ID_LIKE=debian
+HOME_URL="https://www.ubuntu.com/"
+SUPPORT_URL="https://help.ubuntu.com/"
+BUG_REPORT_URL="https://bugs.launchpad.net/ubuntu/"
+PRIVACY_POLICY_URL="https://www.ubuntu.com/legal/terms-and-policies/privacy-policy"
+UBUNTU_CODENAME=resolute
+LOGO=ubuntu-logo
+
+$ lscpu
+Architecture:                            aarch64
+CPU op-mode(s):                          64-bit
+Byte Order:                              Little Endian
+CPU(s):                                  10
+On-line CPU(s) list:                     0-9
+Vendor ID:                               Apple
+Model name:                              -
+Model:                                   0
+Thread(s) per core:                      1
+Core(s) per cluster:                     10
+Socket(s):                               -
+Cluster(s):                              1
+Stepping:                                0x0
+BogoMIPS:                                48.00
+Flags:                                   fp asimd evtstrm aes pmull sha1 sha2 crc32 atomics fphp asimdhp cpuid asimdrdm jscvt fcma lrcpc dcpop sha3 asimddp sha512 asimdfhm dit uscat ilrcpc flagm sb paca pacg dcpodp flagm2 frint i8mm bf16 bti afp ebf16
+Vulnerability Gather data sampling:      Not affected
+Vulnerability Ghostwrite:                Not affected
+Vulnerability Indirect target selection: Not affected
+Vulnerability Itlb multihit:             Not affected
+Vulnerability L1tf:                      Not affected
+Vulnerability Mds:                       Not affected
+Vulnerability Meltdown:                  Not affected
+Vulnerability Mmio stale data:           Not affected
+Vulnerability Old microcode:             Not affected
+Vulnerability Reg file data sampling:    Not affected
+Vulnerability Retbleed:                  Not affected
+Vulnerability Spec rstack overflow:      Not affected
+Vulnerability Spec store bypass:         Vulnerable
+Vulnerability Spectre v1:                Mitigation; __user pointer sanitization
+Vulnerability Spectre v2:                Mitigation; CSV2, but not BHB
+Vulnerability Srbds:                     Not affected
+Vulnerability Tsa:                       Not affected
+Vulnerability Tsx async abort:           Not affected
+Vulnerability Vmscape:                   Not affected
+
+$ free -h
+               total        used        free      shared  buff/cache   available
+Mem:           7.7Gi       656Mi       6.7Gi       504Ki       596Mi       7.1Gi
+Swap:          1.0Gi          0B       1.0Gi
+
+$ lsblk -d -o NAME,SIZE,ROTA,TRAN,MODEL
+NAME    SIZE ROTA TRAN   MODEL
+nbd0      0B    0        
+nbd1      0B    0        
+nbd2      0B    0        
+nbd3      0B    0        
+nbd4      0B    0        
+nbd5      0B    0        
+nbd6      0B    0        
+nbd7      0B    0        
+vda   460.4G    1 virtio 
+vdb   539.3M    1 virtio 
+nbd8      0B    0        
+nbd9      0B    0        
+nbd10     0B    0        
+nbd11     0B    0        
+nbd12     0B    0        
+nbd13     0B    0        
+nbd14     0B    0        
+nbd15     0B    0        
+
+$ uname -a
+Linux 9aa28938692a 7.0.14-linuxkit #1 SMP PREEMPT Mon Nov 16 18:31:34 UTC 2026 aarch64 GNU/Linux
+
+--- Required command outputs ---
+
+$ ls -la ~
+total 16
+drwx------ 2 root root 4096 Nov 23 15:53 .
+drwxr-xr-x 1 root root 4096 Dec  3 11:30 ..
+-rw-r--r-- 1 root root 3106 Apr 20  2026 .bashrc
+-rw-r--r-- 1 root root  132 Apr 20  2026 .profile
+
+$ ps aux | head -10
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+root           1  0.0  0.0  16568  6148 ?        Ss   11:30   0:00 sleep infinity
+root          69  0.0  0.0      0     0 ?        Z    11:32   0:00 [dpkg-preconfigu] <defunct>
+root        1827 33.3  0.0   5472  3240 ?        Ss   11:32   0:00 bash ./Linux/capture_commands.sh
+root        1839  0.0  0.0   5472  2200 ?        S    11:32   0:00 bash ./Linux/capture_commands.sh
+root        1840  0.0  0.0  17096  6184 ?        S    11:32   0:00 tee /workspace/Linux/commands_output.txt
+root        1848  0.0  0.0   6712  3200 ?        R    11:32   0:00 ps aux
+root        1849  0.0  0.0  16924  6040 ?        R    11:32   0:00 head -10
+
+$ df -h
+Filesystem            Size  Used Avail Use% Mounted on
+overlay               453G  2.6G  427G   1% /
+tmpfs                  64M     0   64M   0% /dev
+shm                    64M     0   64M   0% /dev/shm
+/run/host_mark/Users  461G  296G  165G  65% /workspace
+/dev/vda1             453G  2.6G  427G   1% /etc/hosts
+tmpfs                 4.0K     0  4.0K   0% /proc/scsi
+
+$ free -h
+               total        used        free      shared  buff/cache   available
+Mem:           7.7Gi       656Mi       6.7Gi       504Ki       597Mi       7.1Gi
+Swap:          1.0Gi          0B       1.0Gi

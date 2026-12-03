@@ -1,19 +1,19 @@
 # Linux workstation profile and binary representation
 
-> Complete the hardware and operating-system values from your own Linux terminal. Do not use macOS output as Linux evidence. If you use a virtual machine, say that the values describe that VM.
+> Evidence environment: Ubuntu 26.04.1 LTS running in Docker Desktop on an Apple ARM Mac. These are container/VM values, not a physical Linux workstation specification. The container hides the exact CPU model and exposes a virtual disk; use a university Linux VM instead if your instructor expects physical host details.
 
 ## System profile
 
 | Component | Specification |
 |---|---|
-| CPU model | TODO: record from `lscpu` (`Model name`) |
-| CPU cores | TODO: record from `lscpu` (`CPU(s)`) |
-| Total RAM | TODO: record from `free -h` |
-| Available RAM | TODO: record from `free -h` (`available`) |
-| Primary storage size | TODO: record from `lsblk` |
-| Storage type | TODO: check `ROTA` in `lsblk -d -o NAME,SIZE,ROTA,TRAN,MODEL`; 0 means non-rotational flash/SSD, 1 means rotating HDD |
-| Operating system | TODO: record Linux distribution from `/etc/os-release` |
-| Kernel version | TODO: record from `uname -a` |
+| CPU model | Apple ARM64; exact model is not exposed (`lscpu` reports `-`) |
+| CPU cores | 10 logical CPUs visible in the container (`lscpu`) |
+| Total RAM | 7.7 GiB visible (`free -h`) |
+| Available RAM | 7.1 GiB at capture time (`free -h`) |
+| Primary storage size | 460.4 GiB virtual disk (`vda`, `lsblk`); not the Mac's physical drive size |
+| Storage type | Virtual Virtio disk; `ROTA=1` is the virtual device report and does not establish the host drive type |
+| Operating system | Ubuntu 26.04.1 LTS (`/etc/os-release`) |
+| Kernel version | Linux 7.0.14-linuxkit, aarch64 (`uname -a`) |
 
 ## Binary Number Representation
 

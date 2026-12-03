@@ -21,7 +21,9 @@ printf 'Capturing Linux command output to %s\n' "$OUTPUT"
   printf 'DeveloperPortfolio - Linux evidence\n'
   printf 'Captured: %s\n\n' "$(date -Is)"
   printf '%s\n' '--- System profile commands ---'
-  printf '%s\n' '$ lscpu'
+  printf '%s\n' '$ cat /etc/os-release'
+  cat /etc/os-release
+  printf '\n%s\n' '$ lscpu'
   lscpu
   printf '\n%s\n' '$ free -h'
   free -h
