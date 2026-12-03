@@ -7,8 +7,8 @@ A semester portfolio showing work from four beginner developer labs. Each sectio
 | Section | Contents | Status |
 |---|---|---|
 | [Linux](Linux/) | Linux workstation profile, binary conversions, and command output | Waiting for genuine Linux terminal output |
-| [ShellScripts](ShellScripts/) | System report and folder backup scripts | Starter scripts being prepared |
-| [API](API/) | GitHub and JSONPlaceholder responses plus a short REST/JQ explanation | Public API fetch is next |
+| [ShellScripts](ShellScripts/) | System report and folder backup scripts | Scripts run; personal name and roll number remain placeholders |
+| [API](API/) | GitHub and JSONPlaceholder responses plus REST/jq explanation | Public API data captured; explanation needs student review |
 | [Portfolio](Portfolio/) | One-page resume, semester roadmap, and Pages website | Personal details needed before finalizing |
 | [Screenshots](Screenshots/) | Student-captured evidence for the four sections | Add genuine screenshots; none are fabricated |
 
